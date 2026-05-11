@@ -1,0 +1,80 @@
+# ═══════════════════════════════
+# Python
+# ═══════════════════════════════
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environment — kabhi push mat karo (500MB+)
+venv/
+env/
+.env
+.venv
+
+# ═══════════════════════════════
+# Database — local data
+# ═══════════════════════════════
+*.db
+*.sqlite
+*.sqlite3
+
+# ═══════════════════════════════
+# Uploaded Files — user data
+# ═══════════════════════════════
+backend/uploads/
+backend/vectorstore/
+
+# ═══════════════════════════════
+# Environment Variables — SECRET!
+# ═══════════════════════════════
+.env
+.env.local
+.env.production
+backend/.env
+
+# ═══════════════════════════════
+# Node.js
+# ═══════════════════════════════
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Frontend build output
+frontend/dist/
+frontend/build/
+
+# ═══════════════════════════════
+# OS Files
+# ═══════════════════════════════
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# ═══════════════════════════════
+# IDE Files
+# ═══════════════════════════════
+.vscode/
+.idea/
+*.suo
+*.user
+
+# ═══════════════════════════════
+# Logs
+# ═══════════════════════════════
+*.log
+logs/
+
+# ═══════════════════════════════
+# Misc
+# ═══════════════════════════════
+*.zip
+*.tar.gz
